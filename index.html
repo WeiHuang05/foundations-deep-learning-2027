@@ -46,6 +46,7 @@
     .speaker-photo img { margin:0; border-radius:0; box-shadow:none; }
     .speaker-photo img.yuan { object-position:center top; transform:scale(1.8); transform-origin:48% 40%; }
     .speaker-photo img.difan { transform:scale(2.2); transform-origin:34% 37%; }
+    .speaker-photo img.zhou { width:100%; height:100%; transform:scale(1.33); transform-origin:2% 23%; }
     .speaker h3 { font-size:1.13rem; line-height:1.3; margin:0 0 5px; }
     .speaker h3 a { text-decoration:underline; text-underline-offset:2px; }
     .speaker p { max-width:220px; margin:0 auto; font-size:.94rem; line-height:1.45; }
@@ -75,7 +76,7 @@
       .hero-inner { padding:70px 0 76px; }
       .panel { padding:31px 25px 35px; }
       .speaker-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:33px 15px; }
-      .speaker img { width:132px; height:132px; }
+      .speaker img, .speaker-photo { width:132px; height:132px; }
       .venue-layout { grid-template-columns:1fr; gap:12px; }
     }
     @media (max-width:430px) {
@@ -88,7 +89,7 @@
       .panel { padding:27px 17px 30px; margin-bottom:13px; }
       h2 { font-size:1.7rem; }
       .speaker-grid { gap:31px 10px; }
-      .speaker img { width:min(122px,34vw); height:min(122px,34vw); }
+      .speaker img, .speaker-photo { width:min(122px,34vw); height:min(122px,34vw); }
       .speaker h3 { font-size:1rem; }
       .speaker p { font-size:.83rem; }
       .schedule th,.schedule td { padding:12px 8px; font-size:.89rem; }
@@ -144,28 +145,31 @@
         <article class="speaker"><img src="chieh-hsin-lai.jpg" alt="Chieh-Hsin Lai" loading="lazy"><h3><a href="https://chiehhsinjesselai.github.io/" target="_blank" rel="noopener noreferrer">Chieh-Hsin Lai</a></h3><p>Sony · National Yang Ming Chiao Tung University</p></article>
         <article class="speaker"><img src="qiong-zhang.jpg" alt="Qiong Zhang" loading="lazy"><h3><a href="https://sarahqiong.github.io/" target="_blank" rel="noopener noreferrer">Qiong Zhang</a></h3><p>Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)</p></article>
         <article class="speaker"><img src="yan-shuo-tan.jpg" alt="Yan Shuo Tan" loading="lazy"><h3><a href="https://yanshuotan.github.io/" target="_blank" rel="noopener noreferrer">Yan Shuo Tan</a></h3><p>National University of Singapore</p></article>
+        <article class="speaker"><img src="taira-tsuchiya.jpg" alt="Taira Tsuchiya" loading="lazy"><h3><a href="https://tsuchhiii.github.io/" target="_blank" rel="noopener noreferrer">Taira Tsuchiya</a></h3><p>The University of Tokyo</p></article>
+        <article class="speaker"><span class="speaker-photo"><img class="zhou" src="huanjian-zhou.webp" alt="Huanjian Zhou" loading="lazy"></span><h3><a href="https://zhouhj1214.github.io/" target="_blank" rel="noopener noreferrer">Huanjian Zhou</a></h3><p>The University of Tokyo</p></article>
       </div>
     </section>
     <section class="panel" id="programme" aria-labelledby="programme-heading">
       <h2 id="programme-heading">Programme</h2>
-      <p class="programme-note">Preliminary programme · All times are Japan Standard Time (JST, UTC+9).<br>Each invited talk is 45 minutes, including 10 minutes for questions. Speakers and talk titles will be announced later.</p>
+      <p class="programme-note">Preliminary programme · All times are Japan Standard Time (JST, UTC+9).<br>Each invited talk is 45 minutes, including 10 minutes for questions. The speaking order and talk titles will be announced later.</p>
       <h3 class="programme-day">Day 1 · Thursday, 18 February 2027</h3>
       <table class="schedule">
         <caption>Day 1 timetable</caption>
         <thead><tr><th scope="col">Time (JST)</th><th scope="col">Programme</th></tr></thead>
         <tbody>
-          <tr class="break-row"><td>09:00–09:20</td><td>Registration &amp; coffee</td></tr>
-          <tr><td>09:20–09:30</td><td>Opening remarks</td></tr>
-          <tr><td>09:30–10:15</td><td>Invited talk 1</td></tr>
-          <tr><td>10:15–11:00</td><td>Invited talk 2</td></tr>
-          <tr class="break-row"><td>11:00–11:15</td><td>Coffee break</td></tr>
-          <tr><td>11:15–12:00</td><td>Invited talk 3</td></tr>
-          <tr class="break-row"><td>12:00–14:00</td><td>Lunch break</td></tr>
-          <tr><td>14:00–14:45</td><td>Invited talk 4</td></tr>
-          <tr><td>14:45–15:30</td><td>Invited talk 5</td></tr>
-          <tr class="break-row"><td>15:30–16:00</td><td>Coffee break</td></tr>
-          <tr><td>16:00–16:45</td><td>Invited talk 6</td></tr>
-          <tr><td>16:45–17:00</td><td>Discussion</td></tr>
+          <tr class="break-row"><td>09:00–09:15</td><td>Registration &amp; welcome</td></tr>
+          <tr><td>09:15–10:00</td><td>Invited talk 1</td></tr>
+          <tr><td>10:00–10:45</td><td>Invited talk 2</td></tr>
+          <tr class="break-row"><td>10:45–11:00</td><td>Coffee break</td></tr>
+          <tr><td>11:00–11:45</td><td>Invited talk 3</td></tr>
+          <tr><td>11:45–12:30</td><td>Invited talk 4</td></tr>
+          <tr class="break-row"><td>12:30–13:30</td><td>Lunch break</td></tr>
+          <tr><td>13:30–14:15</td><td>Invited talk 5</td></tr>
+          <tr><td>14:15–15:00</td><td>Invited talk 6</td></tr>
+          <tr class="break-row"><td>15:00–15:30</td><td>Coffee &amp; discussion</td></tr>
+          <tr><td>15:30–16:15</td><td>Invited talk 7</td></tr>
+          <tr><td>16:15–17:00</td><td>Invited talk 8</td></tr>
+          <tr><td>17:00–17:15</td><td>Discussion</td></tr>
         </tbody>
       </table>
       <h3 class="programme-day">Day 2 · Friday, 19 February 2027</h3>
@@ -173,17 +177,19 @@
         <caption>Day 2 timetable</caption>
         <thead><tr><th scope="col">Time (JST)</th><th scope="col">Programme</th></tr></thead>
         <tbody>
-          <tr class="break-row"><td>09:00–09:30</td><td>Arrival &amp; coffee</td></tr>
-          <tr><td>09:30–10:15</td><td>Invited talk 7</td></tr>
-          <tr><td>10:15–11:00</td><td>Invited talk 8</td></tr>
-          <tr class="break-row"><td>11:00–11:15</td><td>Coffee break</td></tr>
-          <tr><td>11:15–12:00</td><td>Invited talk 9</td></tr>
-          <tr class="break-row"><td>12:00–14:00</td><td>Lunch break</td></tr>
-          <tr><td>14:00–14:45</td><td>Invited talk 10</td></tr>
-          <tr><td>14:45–15:30</td><td>Invited talk 11</td></tr>
-          <tr class="break-row"><td>15:30–16:00</td><td>Coffee break</td></tr>
-          <tr><td>16:00–16:45</td><td>Invited talk 12</td></tr>
-          <tr><td>16:45–17:00</td><td>Discussion &amp; closing remarks</td></tr>
+          <tr class="break-row"><td>09:00–09:15</td><td>Arrival &amp; coffee</td></tr>
+          <tr><td>09:15–10:00</td><td>Invited talk 9</td></tr>
+          <tr><td>10:00–10:45</td><td>Invited talk 10</td></tr>
+          <tr class="break-row"><td>10:45–11:00</td><td>Coffee break</td></tr>
+          <tr><td>11:00–11:45</td><td>Invited talk 11</td></tr>
+          <tr><td>11:45–12:30</td><td>Invited talk 12</td></tr>
+          <tr class="break-row"><td>12:30–13:30</td><td>Lunch break</td></tr>
+          <tr><td>13:30–14:15</td><td>Invited talk 13</td></tr>
+          <tr><td>14:15–15:00</td><td>Invited talk 14</td></tr>
+          <tr class="break-row"><td>15:00–15:30</td><td>Coffee &amp; discussion</td></tr>
+          <tr><td>15:30–16:15</td><td>Invited talk 15</td></tr>
+          <tr><td>16:15–17:00</td><td>Invited talk 16</td></tr>
+          <tr><td>17:00–17:15</td><td>Discussion &amp; closing remarks</td></tr>
         </tbody>
       </table>
       <p class="schedule-caption">The workshop programme consists of invited talks and discussion. Registration details will be posted here once available.</p>
